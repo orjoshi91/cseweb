@@ -1,3 +1,3 @@
 ## Ovi Joshi
-Major: AI
-Grade: 2nd Year 
+### Major: AI
+### Grade: 2nd Year 
